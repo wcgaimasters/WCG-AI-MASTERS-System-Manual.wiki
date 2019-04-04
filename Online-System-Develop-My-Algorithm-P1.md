@@ -1,6 +1,6 @@
 [Previous Page - Section 1 My Page (2/2)](Online-System-My-Page-P2)
 ***
-## Section 1 - DEVELOP MY ALGORITHM
+## Section 2 - DEVELOP MY ALGORITHM
 ### 1. Start Development
 
 To develop your algorithm 1 (CPU) or 2 (CPU and GPU) instances will be provided depending on your chosen strategy. If you choose to develop a rule-based strategy, 100 hours of a CPU instance use will be provided. If you choose to develop a deep learning strategy, 100 hours of a CPU instance and 100 hours of a GPU instance will be provided.

@@ -16,4 +16,4 @@ Click in “Sign in” and you will be redirected to the login page.
 After the login page loads input your ID and PW.
 
 ***
-[Next Page - Section 1 My Page (2/2)](WCG-AI-Masters-My-Page-P2)
+[Next Page - Section 1 My Page (2/2)](Online-System-My-Page-P2)

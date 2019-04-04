@@ -7,15 +7,15 @@
 After you create and finish your C++ code, you should compile it to create the executable to be run by the WCG AI Masters simulator. The process can be achieved by the following commands (to be run in your strategy directory):
 
 ```console
-wcg@ip:~$ chmod +x mycode.py
-wcg@ip:~$ 
-wcg@ip:~$ 
-wcg@ip:~$ 
+wcg@ip:~$ mkdir build
+wcg@ip:~$ cd build
+wcg@ip:~$ cmake ..
+wcg@ip:~$ make –j8
+wcg@ip:~$ mv (executable_file) ../
 ```
-
 The following image illustrates the process:
 
-<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-System-Manual/blob/master/images/prepare-python.png" width="600"></img></p>
+<p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-System-Manual/blob/master/images/prepare-cpp.png" width="600"></img></p>
 
 ***
-[Next Page - Section 2 Develop My Algorithm (5/7)](Online-System-Develop-My-Algorithm-P5)
+[Next Page - Section 2 Develop My Algorithm (6/7)](Online-System-Develop-My-Algorithm-P6)

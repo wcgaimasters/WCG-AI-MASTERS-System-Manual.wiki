@@ -9,7 +9,7 @@ This document is comprised of four sections:
 - [Section 1](Online-System-My-Page-P1) – My Page.
 - [Section 2](Online-System-Develop-My-Algorithm-P1) – Develop my algorithm and Online Simulator.
 - [Section 3](Online-System-Submit-An-Implementation-P1) – Submit an Implementation.
-- [Section 3](Online-System-FAQ) – Frequently Asked Questions (FAQ).
+- [Section 4](Online-System-FAQ) – Frequently Asked Questions (FAQ).
 
 ***
 [Next Page - Table of Contents](Online-System-Table-of-Contents)

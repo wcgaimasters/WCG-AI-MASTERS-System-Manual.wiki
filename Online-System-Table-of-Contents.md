@@ -5,7 +5,7 @@
 - [Change Password](Online-System-My-Page-P2#2-change-password)
 ### [Section 2 - DEVELOP MY ALGORITHM](Online-System-Develop-My-Algorithm-P1)
 - [Start Development](Online-System-Develop-My-Algorithm-P1#1-start-development)
-- [How to connect to my instance](Online-System-Develop-My-Algorithm-P2#1-connect-to-my-instance-using-linux-and-ssh)
+- [How to connect to my instance](Online-System-Develop-My-Algorithm-P2)
    - [Linux/SSH](Online-System-Develop-My-Algorithm-P2#1-connect-to-my-instance-using-linux-and-ssh)
    - [Windows/Putty](Online-System-Develop-My-Algorithm-P2#2-connect-to-my-instance-using-windows-and-putty)
 - [How to prepare my algorithm](Online-System-Develop-My-Algorithm-P3#1-how-to-prepare-my-algorithm)

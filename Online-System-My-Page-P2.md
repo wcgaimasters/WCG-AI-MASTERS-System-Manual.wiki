@@ -1,4 +1,4 @@
-[Previous Page - Section 1 My Page (1/2)](Online-System-My-Page-P2)
+[Previous Page - Section 1 My Page (1/2)](Online-System-My-Page-P1)
 ***
 ## Section 1 - MY PAGE
 ### 2. Change Password

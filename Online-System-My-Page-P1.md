@@ -4,6 +4,7 @@
 ### 1. Login
 
 Use the ID/PW that you received from the **WCG AI Masters** Administrator.
+
 Enter the **WCG AI Masters Online System** main page.
 
 <p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-System-Manual/blob/master/images/mainpage.png" width="600"></img></p>

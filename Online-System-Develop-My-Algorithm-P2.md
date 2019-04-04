@@ -9,7 +9,7 @@ The IP address information provided is used to access your development instance.
 To access your instance you can use the private key received by email also located in the “Notice” part of your “Develop my algorithm” page. Use the editor of your choice and save the private key in your personal computer with the pem extension. For example: “mykey.pem”. To be able to use the key with SSH you should change the permission of your key with the following command:
 
 ```console
-wcg@ip:~$ chmod 400 mykey.pem
+user@ip:~$ chmod 400 mykey.pem
 ```
 
 Then you can access your instance using the key and the instance IP (change 0.0.0.0 for your instance IP address) and connecting for the user “ubuntu”.

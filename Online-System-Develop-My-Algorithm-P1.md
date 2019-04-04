@@ -5,7 +5,7 @@
 
 To develop your algorithm 1 (CPU) or 2 (CPU and GPU) instances will be provided depending on your chosen strategy. If you choose to develop a rule-based strategy, 100 hours of a CPU instance use will be provided. If you choose to develop a deep learning strategy, 100 hours of a CPU instance and 100 hours of a GPU instance will be provided.
 
-The information regarding your instances: IP addresses and time remaining can always be checked in your “Develop my algorithm” page in the *WCG AI Masters Online System* website as shown next.
+The information regarding your instances: IP addresses and time remaining can always be checked in your “Develop my algorithm” page in the **WCG AI Masters Online System** website as shown next.
 
 <p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-System-Manual/blob/master/images/developmyalgorithm.png" width="600"></img></p>
 

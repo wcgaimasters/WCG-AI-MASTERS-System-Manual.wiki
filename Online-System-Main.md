@@ -6,10 +6,10 @@ The **WCG AI Masters Online System** provides the development platform where eac
 
 ***
 This document is comprised of four sections:
-- [Section 1](Online-system-MyPage-P1) – My Page.
-- [Section 2](Online-system-DevelopMyAlgorithm-P1) – Develop my algorithm and Online Simulator.
-- [Section 3](Online-system-SubmitAnImplementation-P1) – Submit an Implementation.
-- [Section 3](Online-system-FAQ) – Frequently Asked Questions (FAQ).
+- [Section 1](Online-System-MyPage-P1) – My Page.
+- [Section 2](Online-System-DevelopMyAlgorithm-P1) – Develop my algorithm and Online Simulator.
+- [Section 3](Online-System-SubmitAnImplementation-P1) – Submit an Implementation.
+- [Section 3](Online-System-FAQ) – Frequently Asked Questions (FAQ).
 
 ***
 [Next Page - Table of Contents](Online-System-Table-of-Contents)

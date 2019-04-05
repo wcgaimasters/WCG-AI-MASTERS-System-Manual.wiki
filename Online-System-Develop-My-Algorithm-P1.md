@@ -9,7 +9,7 @@ The information regarding your instances: IP addresses and time remaining can al
 
 <p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-System-Manual/blob/master/images/developmyalgorithm.png" width="600"></img></p>
 
-In your “Develop my algorithm” you can control the start and stop of your instances. The button “Start/Stop Development” turn on/off your CPU instance used for development your strategy code. The button “Start/Stop Simulation” turn on/off your GPU instance if your desired strategy is deep learning and turn on/off your simulator instance. The web Simulator page can be accessed via the “Simulator” button.
+In your “Develop my algorithm” you can control the start and stop of your instances. The button “Start/Stop Development” turn on/off your CPU instance used for development your strategy code. The button “Start/Stop Simulation” turn on/off your GPU instance if your desired strategy is deep learning and turn on/off your simulator instance. The web Simulator page can be accessed via the “Simulator” button. After you turn on your simulation, it takes around 5 minutes to boot up and set up all the requirements for the web Simulator, so, if you receive an error message while connecting to the web Simulator, wait for a moment and try to reconnect again.
 
 ***
 [Next Page - Section 2 Develop My Algorithm (2/7)](Online-System-Develop-My-Algorithm-P2)

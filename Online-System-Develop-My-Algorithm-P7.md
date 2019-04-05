@@ -4,6 +4,8 @@
 
 After you start your simulation you will be redirected to a new page where it is possible to control the simulation parameters and see the online instances of the WCG AI Masters Robot Soccer simulator.
 
+Please note that after you turn on your simulation, it takes around 5 minutes to boot up and prepare the web Simulator instance. If you experience an error while connecting just wait for couple minutes and try to reconnect.
+
 ### 1. Simulation Parameters
 
 It is possible to control the following simulation parameters:

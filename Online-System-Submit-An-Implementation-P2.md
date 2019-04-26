@@ -1,4 +1,4 @@
-[Previous Page - Section 3 Submit An Implementation (1/2)](Online-System-Submit-An-Implementation-P1)
+[Previous Page - Section 3 Submit An Implementation (1/3)](Online-System-Submit-An-Implementation-P1)
 ***
 ## Section 3 - SUBMIT AN IMPLEMENTATION
 
@@ -19,4 +19,4 @@ If the process is completed successfully you will be able to see the following p
 <p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-System-Manual/blob/master/images/submitmessage.png" width="600"></img></p>
 
 ***
-[Next Page - Section 4 Frequently Asked Questions (FAQ)](Online-System-FAQ)
+[Next Page - Section 3 Submit An Implementation (3/3)](Online-System-Submit-An-Implementation-P3)

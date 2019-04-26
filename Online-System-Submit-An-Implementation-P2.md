@@ -19,4 +19,4 @@ If the process is completed successfully you will be able to see the following p
 <p align="center"><img src="https://github.com/wcgaimasters/WCG-AI-MASTERS-System-Manual/blob/master/images/submitmessage.png" width="600"></img></p>
 
 ***
-[Next Page - Section 3 Submit An Implementation (3/3)](Online-System-Submit-An-Implementation-P3)
+[Next Page - Section 3 How to transfer files to my instance (3/3)](Online-System-Submit-An-Implementation-P3)

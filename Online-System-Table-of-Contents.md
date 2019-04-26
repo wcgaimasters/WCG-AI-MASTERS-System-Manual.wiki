@@ -19,6 +19,7 @@
 ### [Section 3 - SUBMIT AN IMPLEMENTATION](Online-System-Submit-An-Implementation-P1)
 - [Prepare my implementation](Online-System-Submit-An-Implementation-P1#1-prepare-my-implementation)
 - [How to submit](Online-System-Submit-An-Implementation-P2#1-how-to-submit)
+- [How to transfer files to my instance](Online-System-Submit-An-Implementation-P3#1-how-to-transfer-my-implementation-from-my-local-PC=to-my-instance)
 ### [Section 4 - FAQ](Online-System-FAQ)
 - [Frequently Asked Questions (FAQ)](Online-System-FAQ)
 ***
